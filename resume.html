@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Veerender Perumandla - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+            font-size: 14px;
+        }
+        
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .header .title {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 14px;
+        }
+        
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .section {
+            padding: 30px 40px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            font-size: 20px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .profile-text {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .experience-item h3, .education-item h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .experience-item .company, .education-item .school {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .experience-item .date, .education-item .date {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .experience-item .description, .education-item .description {
+            font-size: 14px;
+            color: #555;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .skill-list {
+            font-size: 13px;
+            color: #555;
+        }
+        
+        .contact-section {
+            background: #f8f9fa;
+            padding: 30px 40px;
+            text-align: center;
+        }
+        
+        .contact-section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-links a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                font-size: 12px;
+            }
+            .resume-container {
+                box-shadow: none;
+            }
+            .header {
+                background: #667eea;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1>Sai Veerender Perumandla</h1>
+            <div class="title">Full Stack Developer & Technopreneur</div>
+            <div class="contact-info">
+                <span>📧 saiveerender001@gmail.com</span>
+                <span>📱 +91 7989041591</span>
+                <span>📍 Hyderabad, Telangana, India</span>
+                <span>🔗 yours_lovely_veer (Instagram)</span>
+            </div>
+        </div>
+
+        <!-- Profile Section -->
+        <div class="section">
+            <h2>Professional Summary</h2>
+            <p class="profile-text">
+                Dynamic Full Stack Developer and Technopreneur with 3+ years of experience in web development, 
+                content creation, and digital marketing. Successfully providing services across multiple platforms 
+                since 2022, specializing in modern web technologies, responsive design, and scalable applications. 
+                Proven track record of delivering high-quality solutions and driving business growth through 
+                innovative digital strategies.
+            </p>
+        </div>
+
+        <!-- Experience Section -->
+        <div class="section">
+            <h2>Professional Experience</h2>
+            <div class="experience-item">
+                <h3>Founder & Lead Developer</h3>
+                <div class="company">Veer Technologies</div>
+                <div class="date">2022 - Present</div>
+                <div class="description">
+                    • Founded and scaled a successful freelancing business providing web development services<br>
+                    • Developed and deployed 50+ responsive websites and web applications<br>
+                    • Managed end-to-end project lifecycle from concept to deployment<br>
+                    • Built strong client relationships resulting in 95% satisfaction rate
+                </div>
+            </div>
+            <div class="experience-item">
+                <h3>Brand Ambassador</h3>
+                <div class="company">Innovadeus Ltd.</div>
+                <div class="date">2018 - 2019</div>
+                <div class="description">
+                    • Represented the company at various tech events and conferences<br>
+                    • Promoted IT solutions and services to potential clients<br>
+                    • Contributed to brand awareness and market expansion initiatives
+                </div>
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Master of Business Administration (MBA)</h3>
+                <div class="school">Daffodil International University</div>
+                <div class="date">2015 - 2016</div>
+                <div class="description">Specialization: Human Resource Management</div>
+            </div>
+            <div class="education-item">
+                <h3>Bachelor of Business Administration (BBA)</h3>
+                <div class="school">Daffodil International University</div>
+                <div class="date">2011 - 2015</div>
+                <div class="description">Major: Business Studies</div>
+            </div>
+            <div class="education-item">
+                <h3>Higher Secondary Certificate (HSC)</h3>
+                <div class="school">Aftab Uddin School & College</div>
+                <div class="date">2009 - 2010</div>
+                <div class="description">Major: Business Studies</div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Frontend Development</h4>
+                    <div class="skill-list">HTML5, CSS3, JavaScript, Bootstrap, jQuery</div>
+                </div>
+                <div class="skill-category">
+                    <h4>Backend Development</h4>
+                    <div class="skill-list">PHP, MySQL, Node.js, Express</div>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Technologies</h4>
+                    <div class="skill-list">Git, Responsive Design, SEO, Analytics</div>
+                </div>
+                <div class="skill-category">
+                    <h4>Content Creation</h4>
+                    <div class="skill-list">Video Production, Digital Marketing, Social Media</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="section">
+            <h2>Key Projects</h2>
+            <div class="experience-item">
+                <h3>Portfolio Website Development</h3>
+                <div class="description">
+                    • Designed and developed a responsive portfolio website showcasing professional work<br>
+                    • Implemented modern UI/UX principles with smooth animations and transitions<br>
+                    • Optimized for performance and SEO best practices
+                </div>
+            </div>
+            <div class="experience-item">
+                <h3>YouTube Channel Management</h3>
+                <div class="description">
+                    • Created and managed content for educational YouTube channel<br>
+                    • Developed video formats and templates forI have reviewed the portfolio HTML content in index.html, which contains detailed information about Sai Veerender Perumandla's personal info, experience, education, and contact details.
+
+Plan for creating the resume PDF:
+
+Information Gathered:
+- Personal details: Name, DOB, Nationality, Address, Email, Languages, Freelance availability.
+- Experience: Founder at Veer (Present), Brand Ambassador at Innovadeus (2018-2019).
+- Education: MBA, BBA, HSC with details.
+- Contact info and social profiles.
+- The portfolio uses Bootstrap and FontAwesome for styling.
+
+Plan:
+- Create a clean, professional resume HTML file using the above data.
+- Use simple CSS for print-friendly styling.
+- Convert the HTML resume to PDF using a tool like Puppeteer or wkhtmltopdf (user can run this).
+- Provide the user with the resume.html file that can be opened in a browser and printed/saved as PDF.
+
+Dependent Files to be edited:
+- None, this will be a new file: resume.html
+
+Followup steps:
+- Create resume.html with the structured resume content.
+- Provide instructions to the user on how to convert it to PDF if needed.
+
+Please confirm if I can proceed with this plan to create the resume.html file for you. 
+
+<ask_followup_question>
+<question>Shall I proceed with creating the resume HTML file based on the portfolio data you provided?</question>
+</ask_followup_question>

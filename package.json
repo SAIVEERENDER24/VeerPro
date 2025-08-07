@@ -1,0 +1,18 @@
+{
+  "name": "veerpro-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website optimized for Apple Silicon Macs",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 dev-server-m1.py",
+    "serve": "python3 -m http.server 8000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npm run dev"
+  },
+  "keywords": ["portfolio", "responsive", "apple-silicon", "m1-optimized"],
+  "author": "Veer Pro",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
